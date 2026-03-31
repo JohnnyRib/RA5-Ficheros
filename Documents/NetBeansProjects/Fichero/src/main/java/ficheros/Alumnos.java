@@ -8,6 +8,8 @@ package ficheros;
  *
  * @author Joao Henrique
  */
+
+//clase Alumnos
 public class Alumnos {
     private String nombre;
     private String apellido;

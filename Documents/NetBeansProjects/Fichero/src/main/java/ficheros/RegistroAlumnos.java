@@ -11,6 +11,8 @@ import java.util.Scanner;
  *
  * @author Joao Henrique
  */
+
+//Clase Registro
 public class RegistroAlumnos {
 
     public static void main(String[] args) {
