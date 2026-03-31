@@ -1,0 +1,2 @@
+Jon;Snow;17;Lord of Winterfell;King of the North
+Jamie Lanister;Lannister;24;Kings Guard;King Slayer
